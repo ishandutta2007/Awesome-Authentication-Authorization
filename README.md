@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Identity and Access Management (IAM) and Authorization market is estimated at **$20B+ in 2026–2027**, driven by cloud-native architectures, zero-trust security mandates, passwordless/passkey adoption, and AI agent identity governance. The sector is **moderately fragmented**: enterprise workforce IAM is concentrated among hyperscalers and incumbents (Microsoft Entra ID, Okta, Ping Identity), while developer-first CIAM and fine-grained authorization (ReBAC/ABAC/Policy-as-Code) remain highly competitive with specialized SaaS and open-source challengers.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Okta Authentication & Authorization](https://okta.com)**  
-
-  Enterprise identity cloud providing Universal Directory, Single Sign-On (SSO), Adaptive MFA, passwordless WebAuthn, and centralized OAuth 2.0/OIDC authorization servers.
-
-
-
-- **[Auth0 (Okta)](https://auth0.com)**  
-
-  Developer-focused authentication and authorization platform offering drop-in Universal Login, social/enterprise connections, Actions extensibility, RBAC, and Auth0 Fine-Grained Authorization (FGA).
-
-
-
-- **[Clerk](https://clerk.com)**  
-
-  Modern developer-first authentication and user management platform featuring pre-built UI components, multi-tenant B2B organizations, session management, and passkey support.
-
-
-
-- **[Stytch](https://stytch.com)**  
-
-  API-first authentication and fraud-prevention platform specializing in passwordless flows, passkeys, B2B multi-tenancy, session management, and device fingerprinting.
-
-
-
-- **[Descope](https://descope.com)**  
-
-  Drag-and-drop authentication and user management platform enabling no-code/low-code login workflows, SSO, MFA, passkeys, and RBAC/FGA enforcement.
-
-
-
-- **[WorkOS](https://workos.com)**  
-
-  Enterprise-readiness platform providing unified APIs for SAML/OIDC Enterprise SSO, SCIM Directory Sync, Admin Portal onboarding, and AuthKit user management.
-
-
-
-- **[Permit.io](https://permit.io)**  
-
-  Full-stack permissions-as-a-service platform built on OPA and Cedar enabling visual RBAC, ABAC, and ReBAC policy modeling, approval flows, and low-latency authorization checks.
-
-
-
-- **[Cerbos Hub](https://cerbos.dev)**  
-
-  Managed control plane for open-source Cerbos providing centralized policy distribution, CI/CD policy testing, audit trails, and decoupled authorization across microservices.
-
-
-
-- **[Microsoft Entra ID](https://microsoft.com)**  
-
-  Cloud-native enterprise identity and access management service offering Conditional Access, phishing-resistant MFA, SAML/OIDC federation, and identity governance.
-
-
-
-- **[Ping Identity (PingOne)](https://pingidentity.com)**  
-
-  Enterprise identity security platform delivering customer and workforce IAM, risk-based authentication, OAuth/OIDC/SAML federation, and dynamic authorization.
+| Platform | Description | Starting Price | Free Tier Limit | Company Size |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Entra ID](https://microsoft.com)** | Cloud-native enterprise IAM offering Conditional Access, phishing-resistant MFA, SAML/OIDC federation, and identity governance. | `$7/user/mo` (P1) | Unlimited basic directory & SSO; External ID includes 50,000 MAUs free | `$3T+ market cap` |
+| **[Okta Authentication & Authorization](https://okta.com)** | Enterprise identity cloud providing Universal Directory, SSO, Adaptive MFA, WebAuthn, and centralized OAuth 2.0/OIDC servers. | `$6/user/mo` (`$1,500/yr` min) | 30-day free trial (up to 100 users, no permanent free tier) | `$2.6B+ ARR` |
+| **[Ping Identity (PingOne)](https://pingidentity.com)** | Enterprise identity security platform delivering customer and workforce IAM, risk-based auth, and dynamic authorization. | `$1.45/user/mo` (`$50k/yr` cloud min) | Time-bound free trial upon request (no permanent free tier) | `$2.8B valuation` |
+| **[Auth0 (Okta)](https://auth0.com)** | Developer-focused auth platform offering Universal Login, social/enterprise connections, Actions, RBAC, and Auth0 FGA. | `$35/mo` (Essentials) | Up to 25,000 MAUs, 1 enterprise connection, 1–2 days log retention | `$200M+ ARR` |
+| **[Stytch](https://stytch.com)** | API-first auth and fraud-prevention platform specializing in passwordless flows, passkeys, B2B multi-tenancy, and device fingerprinting. | `$99/mo` (Growth) | Up to 10,000 MAUs, 5 SSO/SCIM connections, 10,000 device fingerprints | `$1B valuation` |
+| **[WorkOS](https://workos.com)** | Enterprise-readiness platform providing unified APIs for SAML/OIDC Enterprise SSO, SCIM Directory Sync, and AuthKit. | `$125/mo` per SSO/SCIM connection | Up to 1,000,000 MAUs free on AuthKit; free staging/test IdP | `$500M+ valuation` |
+| **[Clerk](https://clerk.com)** | Developer-first auth and user management platform featuring pre-built UI components, B2B organizations, and passkey support. | `$25/mo` (Pro) | Up to 50,000 Monthly Retained Users (MRUs) per app, 100 orgs | `$100M+ valuation` |
+| **[Descope](https://descope.com)** | Drag-and-drop auth platform enabling no-code/low-code login workflows, SSO, MFA, passkeys, and RBAC/FGA enforcement. | `$249/mo` (Pro) | Up to 7,500 MAUs, 10 active tenants, 3 SSO connections | `$53M+ raised` |
+| **[Permit.io](https://permit.io)** | Full-stack permissions-as-a-service built on OPA and Cedar enabling visual RBAC, ABAC, and ReBAC policy modeling. | `$99/mo` (Pro) | Up to 1,000 Monthly Active Identities, 20 tenants, 3 environments | `$16M+ raised` |
+| **[Cerbos Hub](https://cerbos.dev)** | Managed control plane for open-source Cerbos providing centralized policy distribution, CI/CD testing, and audit trails. | `$99/mo` (Team) | Up to 100 Monthly Active Principals, 1 workspace, 2 PDPs | `$12M+ raised` |
 
 
 

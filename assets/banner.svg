@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360" role="img" aria-label="Awesome Authentication and Authorization Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#131c3a"/>
+      <stop offset="100%" stop-color="#0d1326"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <style>
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+      }
+      @keyframes floatAlt {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(7px); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.9; }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -48; }
+      }
+      .pill-1 { animation: floatSlow 5.5s ease-in-out infinite; }
+      .pill-2 { animation: floatAlt 6.5s ease-in-out infinite; }
+      .pill-3 { animation: floatSlow 7s ease-in-out infinite 0.8s; }
+      .flow-line { stroke-dasharray: 8 8; animation: dashFlow 2.4s linear infinite; }
+      .orb-pulse { animation: pulseGlow 6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)" class="orb-pulse"/>
+  <circle cx="980" cy="270" r="210" fill="url(#orb2)" class="orb-pulse"/>
+
+  <!-- Decorative Auth Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.35">
+    <path d="M 80 290 C 260 220, 420 320, 620 260 C 820 200, 960 280, 1140 210" class="flow-line"/>
+    <path d="M 60 70 C 240 120, 460 40, 680 95 C 880 145, 1020 60, 1160 110" class="flow-line"/>
+  </g>
+
+  <!-- Floating Protocol Pills (Right/Bottom) -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600">
+    <g class="pill-1">
+      <rect x="860" y="54" width="112" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="916" y="74" text-anchor="middle" fill="#e0f2fe">OAuth 2.1</text>
+    </g>
+    <g class="pill-2">
+      <rect x="995" y="88" width="120" height="30" rx="15" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="1055" y="108" text-anchor="middle" fill="#e0e7ff">Passkeys / FIDO2</text>
+    </g>
+    <g class="pill-3">
+      <rect x="900" y="272" width="126" height="30" rx="15" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5"/>
+      <text x="963" y="292" text-anchor="middle" fill="#f3e8ff">RBAC · ABAC · ReBAC</text>
+    </g>
+    <g class="pill-1">
+      <rect x="745" y="282" width="132" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="811" y="302" text-anchor="middle" fill="#bae6fd">OIDC · SAML 2.0</text>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Highest Paint Order) -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="64" y="92" width="6" height="156" rx="3" fill="url(#accentGrad)"/>
+    <text x="92" y="148" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Authentication
+    </text>
+    <text x="92" y="196" font-size="42" font-weight="800" fill="url(#accentGrad)" letter-spacing="-0.5">
+      &amp; Authorization
+    </text>
+    <text x="92" y="238" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS &amp; Open-Source IAM, OAuth 2.1, Passkeys &amp; Fine-Grained Access Control
+    </text>
+  </g>
+</svg>

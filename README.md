@@ -71,70 +71,70 @@ The global Identity and Access Management (IAM) and Authorization market is esti
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   CNCF open-source Identity and Access Management (IAM) server offering SSO, OAuth 2.0, OpenID Connect, SAML 2.0, Passkeys/WebAuthn, user federation, and fine-grained authorization services.
 
-- **[Better Auth](https://github.com/better-auth/better-auth)** [![GitHub stars](https://img.shields.io/github/stars/better-auth/better-auth?style=social&color=white)](https://github.com/better-auth/better-auth/stargazers)  
+- **[Better Auth](https://github.com/better-auth/better-auth)** [![GitHub_Stars](https://img.shields.io/github/stars/better-auth/better-auth?style=social&color=white)](https://github.com/better-auth/better-auth/stargazers)  
   Comprehensive, framework-agnostic TypeScript authentication and authorization framework supporting sessions, 2FA, passkeys, multi-tenant organizations, and RBAC plugins.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Lightweight, self-hosted authentication and authorization server providing OpenID Connect 1.0 provider capabilities, 2FA/WebAuthn, and granular access rules for reverse proxies.
 
-- **[Auth.js (formerly NextAuth.js)](https://github.com/nextauthjs/next-auth)** [![GitHub stars](https://img.shields.io/github/stars/nextauthjs/next-auth?style=social&color=white)](https://github.com/nextauthjs/next-auth/stargazers)  
+- **[Auth.js (formerly NextAuth.js)](https://github.com/nextauthjs/next-auth)** [![GitHub_Stars](https://img.shields.io/github/stars/nextauthjs/next-auth?style=social&color=white)](https://github.com/nextauthjs/next-auth/stargazers)  
   Popular open-source authentication library for modern web frameworks (Next.js, SvelteKit, Express, SolidStart) supporting OAuth, OIDC, passkeys, and database sessions.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Self-hosted, open-source identity provider supporting OAuth2/OIDC, SAML, LDAP, RADIUS, forward-auth proxying, WebAuthn, and visual policy/stage flows.
 
-- **[Passport.js](https://github.com/jaredhanson/passport)** [![GitHub stars](https://img.shields.io/github/stars/jaredhanson/passport?style=social&color=white)](https://github.com/jaredhanson/passport/stargazers)  
+- **[Passport.js](https://github.com/jaredhanson/passport)** [![GitHub_Stars](https://img.shields.io/github/stars/jaredhanson/passport?style=social&color=white)](https://github.com/jaredhanson/passport/stargazers)  
   Modular, unobtrusive authentication middleware for Node.js supporting 500+ authentication strategies including OAuth, OIDC, SAML, and local credentials.
 
-- **[Casbin](https://github.com/casbin/casbin)** [![GitHub stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
+- **[Casbin](https://github.com/casbin/casbin)** [![GitHub_Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
   Versatile open-source authorization library supporting ACL, RBAC, ABAC, and ReBAC models across Go, Java, Node.js, Python, Rust, and .NET applications.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Turnkey, cloud-native open-source identity infrastructure written in Go featuring multi-tenancy, B2B organizations, OIDC/OAuth2/SAML, passkeys, and immutable audit trails.
 
-- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
+- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub_Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
   Open-source authentication solution and Auth0/Clerk alternative offering customizable login UIs, secure session management, MFA, multi-tenancy, and social/enterprise SSO.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   UI-first open-source Identity and Access Management (IAM) / Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, LDAP, WebAuthn, and Casbin RBAC.
 
-- **[Logto](https://github.com/logto-io/logto)** [![GitHub stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub_Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
   Open-source Auth0/Clerk alternative offering OIDC/OAuth2, multi-tenant B2B organizations, RBAC, social/enterprise SSO, and customizable sign-in experiences.
 
-- **[Ory Stack (Kratos, Hydra & Keto)](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Stack (Kratos, Hydra & Keto)](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native, headless open-source identity suite uniting user identity & self-service flows (Kratos), OpenID-certified OAuth 2.1/OIDC (Hydra), and Zanzibar-style ReBAC permissions (Keto).
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF graduated general-purpose policy-as-code engine (Rego) enabling decoupled, context-aware RBAC and ABAC authorization decisions across APIs, gateways, and Kubernetes.
 
-- **[Pocket ID](https://github.com/pocket-id/pocket-id)** [![GitHub stars](https://img.shields.io/github/stars/pocket-id/pocket-id?style=social&color=white)](https://github.com/pocket-id/pocket-id/stargazers)  
+- **[Pocket ID](https://github.com/pocket-id/pocket-id)** [![GitHub_Stars](https://img.shields.io/github/stars/pocket-id/pocket-id?style=social&color=white)](https://github.com/pocket-id/pocket-id/stargazers)  
   Simple, lightweight OIDC provider that allows users to authenticate with passkeys (WebAuthn/FIDO2) without passwords.
 
-- **[Dex (CNCF)](https://github.com/dexidp/dex)** [![GitHub stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+- **[Dex (CNCF)](https://github.com/dexidp/dex)** [![GitHub_Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
   Federated OpenID Connect provider acting as a lightweight portal to upstream LDAP, SAML, and GitHub/Google identities.
 
-- **[Hanko](https://github.com/teamhanko/hanko)** [![GitHub stars](https://img.shields.io/github/stars/teamhanko/hanko?style=social&color=white)](https://github.com/teamhanko/hanko/stargazers)  
+- **[Hanko](https://github.com/teamhanko/hanko)** [![GitHub_Stars](https://img.shields.io/github/stars/teamhanko/hanko?style=social&color=white)](https://github.com/teamhanko/hanko/stargazers)  
   Open-source, passkey-first authentication and user management backend built around WebAuthn/FIDO2.
 
-- **[SpiceDB](https://github.com/authzed/spicedb)** [![GitHub stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
+- **[SpiceDB](https://github.com/authzed/spicedb)** [![GitHub_Stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
   Open-source, horizontally scalable permissions database modeled on Google Zanzibar for computing real-time, relationship-driven access control across complex resource hierarchies.
 
-- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
   CNCF-incubating, Zanzibar-inspired fine-grained authorization engine combining Relationship-Based Access Control (ReBAC) and ABAC for high-speed permission checks.
 
-- **[Permit.io OPAL](https://github.com/permitio/opal)** [![GitHub stars](https://img.shields.io/github/stars/permitio/opal?style=social&color=white)](https://github.com/permitio/opal/stargazers)  
+- **[Permit.io OPAL](https://github.com/permitio/opal)** [![GitHub_Stars](https://img.shields.io/github/stars/permitio/opal?style=social&color=white)](https://github.com/permitio/opal/stargazers)  
   Real-time policy and data administration layer synchronizing distributed OPA and Cedar engines in production.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   Identity-aware access proxy enforcing continuous OIDC authentication and context-aware authorization for internal apps.
 
-- **[Cerbos (Open-Source)](https://github.com/cerbos/cerbos)** [![GitHub stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
+- **[Cerbos (Open-Source)](https://github.com/cerbos/cerbos)** [![GitHub_Stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
   Stateless, self-hosted Policy Decision Point (PDP) allowing teams to author human-readable YAML authorization policies (RBAC/ABAC) decoupled from application code.
 
-- **[Cedar Policy (AWS)](https://github.com/cedar-policy/cedar)** [![GitHub stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white)](https://github.com/cedar-policy/cedar/stargazers)  
+- **[Cedar Policy (AWS)](https://github.com/cedar-policy/cedar)** [![GitHub_Stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white)](https://github.com/cedar-policy/cedar/stargazers)  
   Open-source, formally verifiable authorization policy language and evaluation engine built for expressive, fast, and auditable RBAC and ABAC decisions.
 
 
